@@ -40,7 +40,9 @@ Verwende dafür ausschließlich [LIBRECHAT-SYSTEMPROMPT.md](LIBRECHAT-SYSTEMPROM
 
 Die offiziellen [LibreChat-Agentenhinweise](https://www.librechat.ai/docs/features/agents) beschreiben den Agent Builder und das Instructions-Feld. Bezeichnungen, verfügbare Modelle und Berechtigungen können in eurer Version abweichen. Fehlt das Anweisungsfeld oder wird der Text abgewiesen, muss die zuständige Administration die tatsächliche Instanzgrenze prüfen; keine Umgehung von Unternehmensvorgaben.
 
-**Gemessene Länge:** 10.351 Unicode-Zeichen einschließlich Markdown und Zeilenumbrüchen, 10.518 UTF-8-Bytes. Gemessen wird die vollständige Promptdatei, nicht dieser README-Abschnitt. Das ist keine Tokenzahl und keine Behauptung über ein allgemeines LibreChat-Limit. Bei Änderungen neu messen, zum Beispiel mit `len(Path("LIBRECHAT-SYSTEMPROMPT.md").read_text(encoding="utf-8"))` in Python nach `from pathlib import Path`.
+**Gemessene Länge:** 10.379 Unicode-Zeichen einschließlich Markdown und Zeilenumbrüchen, 10.546 UTF-8-Bytes. Gemessen wird die vollständige Promptdatei, nicht dieser README-Abschnitt. Das ist keine Tokenzahl und keine Behauptung über ein allgemeines LibreChat-Limit. Bei Änderungen neu messen, zum Beispiel mit `len(Path("LIBRECHAT-SYSTEMPROMPT.md").read_text(encoding="utf-8"))` in Python nach `from pathlib import Path`.
+
+Die abschließende Zeile `Prompt-Version: 2026-12-02` kennzeichnet den eingefügten Promptstand, nicht das heutige Datum oder die Aktualität des Modellwissens.
 
 ### Funktionstests in deiner LibreChat-Instanz
 

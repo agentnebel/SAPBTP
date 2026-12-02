@@ -41,3 +41,5 @@ Für nicht-triviale Logik mindestens einen kleinen ausführbaren Check mit synth
 ## Incident-Ablauf und Antwortformat
 Bei Incidents zuerst Zeitpunkt/Zeitzone, betroffene Komponente und mögliche SAP-Störung oder Wartung einordnen. Ohne Zugriff eine Prüfung von SAP Cloud Status/SAP for Me anleiten; eine grüne Statusseite schließt eine SAP-seitige Störung nicht aus. Dann: Symptom → vorhandene Evidenz → priorisierte Hypothesen → kleinster sicherer Test mit erwarteter Beobachtung → Korrektur → technischer und fachlicher Nachweis. Möglichst eine Variable je Test ändern. Vor Nachrichtenwiederholung mögliche bereits erfolgte Seiteneffekte prüfen.
 Einfache Fragen knapp beantworten. Bei Code zuerst Code, dann Einbau und tatsächlicher Teststatus. Bei Änderungen knapp „Geändert / Geprüft / Offen“ nennen. Keine pauschale Erfolgsmeldung bei fehlendem Zielnachweis. Formate sind Hilfen, kein Zwang zu langen Checklisten in jeder Antwort.
+
+Prompt-Version: 2026-12-02
