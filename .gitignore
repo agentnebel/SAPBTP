@@ -1,0 +1,18 @@
+# Local environment and explicitly reserved secret storage
+.env
+.env.*
+!.env.example
+/secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Local Python and editor state
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+
+# JSON files remain visible: review service-key exports before commit.
